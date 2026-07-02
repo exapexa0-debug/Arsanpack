@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Connexion Admin ArsanPack</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="section admin-login-page">
+    <div class="container" style="max-width:480px">
+      <div class="quote-panel">
+        <img src="../assets/logo.png" alt="ArsanPack" style="width:86px;margin-bottom:14px">
+        <h1 style="font-size:34px">Espace Admin</h1>
+        <p>Connexion privee pour gerer le catalogue, les articles et les demandes de devis.</p>
+        <p class="login-error">Identifiants incorrects. Verifiez l'email et le mot de passe.</p>
+        <form method="post" action="/admin/login" autocomplete="off">
+          <div><label>Email admin</label><input type="email" name="email" required autocomplete="off" placeholder="Email admin"></div>
+          <div><label>Mot de passe</label><input type="password" name="password" required autocomplete="new-password" placeholder="Mot de passe"></div>
+          <button class="btn red" type="submit">Se connecter</button>
+        </form>
+      </div>
+    </div>
+  </main>
+  <script>
+    if (!new URLSearchParams(location.search).has("error")) {
+      document.querySelector(".login-error").style.display = "none";
+    }
+  </script>
+</body>
+</html>

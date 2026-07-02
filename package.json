@@ -1,0 +1,5 @@
+{
+  "scripts": {
+    "dev": "node work/static-server.js outputs/arsanpack-site 4181"
+  }
+}

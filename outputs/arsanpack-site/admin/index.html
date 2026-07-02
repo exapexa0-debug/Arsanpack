@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dashboard ArsanPack</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="stylesheet" href="../styles.css?v=2">
+</head>
+<body>
+  <main id="admin-app" class="admin-shell">
+    <aside class="admin-side">
+      <img src="../assets/logo.png" alt="ArsanPack">
+      <h2>ArsanPack</h2>
+      <div class="admin-tabs">
+        <button class="active" data-tab="quotes">Demandes de devis</button>
+        <button data-tab="products">Catalogue produits</button>
+        <button data-tab="posts">Articles blog</button>
+        <button data-tab="settings">Export & reset</button>
+      </div>
+      <p><a href="../index.html">Retour au site</a></p>
+      <form method="post" action="/admin/logout">
+        <button class="btn ghost" type="submit">Deconnexion</button>
+      </form>
+    </aside>
+    <section class="admin-main">
+      <div id="admin-content"></div>
+    </section>
+  </main>
+  <div class="toast"></div>
+  <script src="../data.js?v=2"></script>
+  <script src="admin.js?v=2"></script>
+</body>
+</html>
